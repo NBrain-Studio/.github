@@ -21,12 +21,25 @@ We build and operate **35+ live production systems** serving enterprises, hospit
 
 ---
 
+## Open-Source & Agentic Web Ecosystem (MIT / CC-BY-4.0)
+
+| Project | Description | Link |
+| :--- | :--- | :--- |
+| **Free ZATCA QR Inspector (WebMCP)** | Zero-signup 100% browser-side Saudi ZATCA Phase 1 & 2 TLV QR decoder, generator & 15% SAR VAT calculator | [nbra.in/tools/zatca-qr-inspector](https://nbra.in/tools/zatca-qr-inspector) |
+| **`nbrain-zatca-mcp` (v1.0.0)** | Official zero-dependency Model Context Protocol (MCP) server for Claude, Cursor, VS Code & AI agents (live HTTP endpoint: `https://nbra.in/mcp`) | [NBrain-Studio/nbrain-zatca-mcp](https://github.com/NBrain-Studio/nbrain-zatca-mcp) |
+| **`nbrain-zatca-tlv` (v1.0.0)** | Zero-dependency Decimal-safe Python SDK & CLI for Saudi ZATCA Phase 1 & 2 TLV Base64 QR | [NBrain-Studio/nbrain-zatca-tlv](https://github.com/NBrain-Studio/nbrain-zatca-tlv) |
+| **`zatca-tlv-benchmark` (v1.0.0)** | Open CC-BY-4.0 50-case validation benchmark covering Phase 1, Phase 2 cryptographic tags & Arabic UTF-8 edge cases | [NBrain-Studio/zatca-tlv-benchmark](https://github.com/NBrain-Studio/zatca-tlv-benchmark) |
+
+---
+
 ## Verified Official Channels
 
-- **Official Website:** [https://nbra.in](https://nbra.in) · [Brand & Solutions](https://nbra.in/brand) · [About](https://nbra.in/about)
+- **Official Website:** [https://nbra.in](https://nbra.in) · [Brand & Solutions](https://nbra.in/brand) · [Free ZATCA Tool](https://nbra.in/tools/zatca-qr-inspector) · [Live MCP Manifest](https://nbra.in/.well-known/mcp.json)
 - **Founder Entity Home:** [Eng. Nadeem Mohamed Badr El-Din (nadeembadr.com/about/)](https://nadeembadr.com/about/)
 - **Dual-Brand Press Kit:** [nadeembadr.com/brand/](https://nadeembadr.com/brand/)
 - **LinkedIn Company Page:** [linkedin.com/company/nbrain-studio](https://www.linkedin.com/company/nbrain-studio/)
+- **Dev.to Engineering Org:** [dev.to/nbrain](https://dev.to/nbrain) · Founder [dev.to/nadeembadr](https://dev.to/nadeembadr)
+- **Product Hunt Founder:** [producthunt.com/@nadeembadr00](https://www.producthunt.com/@nadeembadr00)
 - **YouTube Showcases:** [@NadeemMBadr](https://www.youtube.com/@NadeemMBadr)
 - **Direct Contact:** `support@nbra.in` · `hi@nadeembadr.com` · WhatsApp [+20 155 228 2852](https://wa.me/201552282852)
 
