@@ -1,52 +1,34 @@
-# NBrain (منظومة إن برين) — Egyptian & MENA AI Engineering, Clinical Vision & ZATCA ERP Studio
+# NBrain (منظومة إن برين — nbra.in)
 
-<p align="center">
-  <img src="https://nbra.in/assets/img/NBrain.png" alt="NBrain Official Emblem" width="128" />
-</p>
+**Independent Egyptian & MENA AI Engineering, GCC E-Invoicing ERP, Clinical Medical Imaging & 16KB Mobile Studio** — founded in Cairo, Egypt by **[Eng. Nadeem Mohamed Badr El-Din (م. نديم محمد بدر الدين)](https://nadeembadr.com/about/)** (`ORCID: 0009-0005-5836-2631`).
 
-**NBrain** (Arabic: **منظومة إن برين** · Official Hub: [nbra.in](https://nbra.in) · Brand & Solutions: [nbra.in/brand](https://nbra.in/brand)) is an Egyptian & MENA Artificial Intelligence, Clinical Computer Vision, Saudi ZATCA Phase 2 Cloud ERP, and 16KB-Ready Mobile Engineering Studio headquartered in **Cairo, Egypt**, founded by **[Eng. Nadeem Mohamed Badr El-Din](https://nadeembadr.com/about/)** ([ORCID: 0009-0005-5836-2631](https://orcid.org/0009-0005-5836-2631) · [@NadeemBadr00](https://github.com/NadeemBadr00)).
+## Live Flagship Web Tools, APIs & Certification (`https://nbra.in`)
+- **Free Saudi ZATCA Phase 1 & 2 QR Inspector (WebMCP)**: https://nbra.in/tools/zatca-qr-inspector
+- **Free UAE Peppol PINT-AE UBL 2.1 XML & 15-Digit FTA TRN Validator**: https://nbra.in/tools/uae-peppol-einvoice-validator
+- **Free GCC & Egypt VAT Invoice Builder (KSA 15% · EGY 14% · BHR 10% · UAE/OMN 5%)**: https://nbra.in/tools/saudi-egypt-vat-invoice
+- **Free Browser DICOM Part-10 Header & Private-Tag Anonymizer**: https://nbra.in/tools/dicom-anonymizer
+- **Free OpenBadges 3.0 GCC E-Invoicing & AI Certification (1-Click LinkedIn)**: https://nbra.in/certifications
+- **2026–2027 State of MENA E-Invoicing & Clinical AI Benchmark Report**: https://nbra.in/reports/mena-einvoicing-ai-2026
+- **Live MCP Server (`POST /mcp`) · OpenAPI 3.1 (`/openapi.json`) · Google A2A Card (`/.well-known/agent-card.json`)**
 
-We build and operate **35+ live production systems** serving enterprises, hospitals, factories, and SaaS founders across **Egypt, Saudi Arabia, UAE, Qatar, Kuwait, Europe, and global remote teams**.
-
----
-
-## Core Engineering Divisions & Live Deployments
-
-| Division | Flagship Systems & Benchmarks | Live Production URLs |
+## Open-Source Engineering Ecosystem (14 Public Repositories)
+| Repository | Category | Purpose |
 | :--- | :--- | :--- |
-| **Saudi ZATCA Phase 2 & Cloud ERP** | Fatoora UBL 2.1 XML, TLV QR Base64, 15% VAT, zero-drift `Decimal` double-entry ledgers, Factory BOM & Scrap Costing, ZKTeco to Odoo 19 | [zatca.nbra.in](https://zatca.nbra.in) · [erp.nbra.in](https://erp.nbra.in) · [pack.nbra.in](https://pack.nbra.in) · [odoozk.nbra.in](https://odoozk.nbra.in) |
-| **Clinical Medical AI & Computer Vision** | **Nabd Masr (Nadeem_CXR V8)**: **94.99% Mean AUROC** on VinDr-CXR, **86.86% Macro AUROC** across 50,525 scans, **87.52%** localization ([CERN DOI: 10.5281/zenodo.24861741](https://doi.org/10.5281/zenodo.24861741), Egyptian Cabinet & Ministry of Health spotlight); **MedCore CephTrace** (29 orthodontic landmarks) | [nabdmasr.nbra.in](https://nabdmasr.nbra.in) · [cv.nbra.in](https://cv.nbra.in) · [traffic.nbra.in](https://traffic.nbra.in) |
-| **Arabic NLP RAG & Multi-Agent Automation** | **Nadeem Gravity OS** (80+ specialized automation hubs, <1ms Rust guardrails, <15ms SQLite FTS5 RAG), 24/7 WhatsApp Cloud API v21.0 & CRM automation | [antigravity.nbra.in](https://antigravity.nbra.in) · [scan.nbra.in](https://scan.nbra.in) · [safqa.nbra.in](https://safqa.nbra.in) |
-| **16KB Mobile Apps & Rust/WebGPU Engines** | **SmartDocs AI** (published on Google Play), **Wasel Live** 3D VIP Super-App (16KB ELF AAB), **FilmCraft & PhotoCraft** 60fps Rust/WebAssembly/WebGPU NLE & PSD studio | [Google Play](https://play.google.com/store/apps/details?id=com.docuai.smartdocs) · [wasel.nbra.in](https://wasel.nbra.in) · [edit.nbra.in](https://edit.nbra.in) |
+| [`nbrain-zatca-mcp`](https://github.com/NBrain-Studio/nbrain-zatca-mcp) | Official MCP Registry + GHCR Docker | Saudi ZATCA & UAE PINT-AE MCP Server (`v1.1.0`, Railway/Vercel/Cloudflare templates) |
+| [`nbrain-zatca-tlv`](https://github.com/NBrain-Studio/nbrain-zatca-tlv) | Python SDK + JOSS Paper | Zero-dependency Decimal-safe ZATCA Phase 1/2 TLV engine |
+| [`zatca-tlv-benchmark`](https://github.com/NBrain-Studio/zatca-tlv-benchmark) | Open Dataset (CC-BY-4.0) | 50-case synthetic validation suite (`DOI: 10.5281/zenodo.24876434`) |
+| [`zatca-tlv-validate-action`](https://github.com/NBrain-Studio/zatca-tlv-validate-action) | GitHub Actions Marketplace | CI/CD validator for ZATCA TLV QR & UAE FTA TRN |
+| [`nbrain-zatca-vscode`](https://github.com/NBrain-Studio/nbrain-zatca-vscode) | VS Code / Cursor / Open VSX | Inline hover decoder for ZATCA TLV QR strings (`.vsix` in Releases) |
+| [`nbrain-zatca-chrome-extension`](https://github.com/NBrain-Studio/nbrain-zatca-chrome-extension) | Chrome Manifest V3 | 100% offline browser extension (`.zip` in Releases) |
+| [`n8n-nodes-nbrain-zatca`](https://github.com/NBrain-Studio/n8n-nodes-nbrain-zatca) | n8n Community Node | Workflow automation node for Saudi ZATCA & UAE PINT-AE |
+| [`odoo-nbrain-zatca-qr-audit`](https://github.com/NBrain-Studio/odoo-nbrain-zatca-qr-audit) | Odoo 17/18/19 Module | LGPL-3 GCC e-invoicing QR & TRN audit module |
+| [`nbrain-zatca-qr-woocommerce`](https://github.com/NBrain-Studio/nbrain-zatca-qr-woocommerce) | WordPress / WooCommerce | UTF-8 byte-safe ZATCA TLV shortcode plugin |
+| [`nbrain-salla-zid-zatca-webhook`](https://github.com/NBrain-Studio/nbrain-salla-zid-zatca-webhook) | Saudi Salla / Zid | HMAC-SHA256 webhook -> ZATCA TLV invoice starter |
+| [`nbrain-dicom-scrub`](https://github.com/NBrain-Studio/nbrain-dicom-scrub) | Clinical MedAI + JOSS Paper | Zero-dependency DICOM Part-10 header & private-tag PHI scrubber (`v1.1.0`) |
+| [`nbrain-flutter-16kb-audit`](https://github.com/NBrain-Studio/nbrain-flutter-16kb-audit) | Android 15/16 & Flutter | Google Play 16KB ELF64 alignment & Arabic RTL linter |
+| [`nbrain-ollama-mena-compliance`](https://github.com/NBrain-Studio/nbrain-ollama-mena-compliance) | Local AI (Ollama) | Offline `Modelfile` for GCC e-invoicing & clinical DICOM rules |
+| [`nbrain-geo-radar`](https://github.com/NBrain-Studio/nbrain-geo-radar) | Automated Monitoring | Weekly GitHub Actions GEO & Knowledge Graph telemetry radar v3.0 |
 
----
-
-## Open-Source & Agentic Web Ecosystem (MIT / CC-BY-4.0)
-
-| Project | Description | Link |
-| :--- | :--- | :--- |
-| **Free Engineering & AI Tools Hub** | Zero-signup 100% browser-side ZATCA QR Inspector (WebMCP), Saudi 15% & Egypt 14% VAT Invoice Builder, and HIPAA DICOM Anonymizer | [nbra.in/tools](https://nbra.in/tools) |
-| **`nbrain-zatca-mcp` (v1.0.0)** | Official zero-dependency Model Context Protocol (MCP) server for Claude, Cursor, VS Code & AI agents (live HTTP endpoint: `https://nbra.in/mcp`) | [NBrain-Studio/nbrain-zatca-mcp](https://github.com/NBrain-Studio/nbrain-zatca-mcp) |
-| **`nbrain-zatca-tlv` (v1.0.0)** | Zero-dependency Decimal-safe Python SDK & CLI for Saudi ZATCA Phase 1 & 2 TLV Base64 QR | [NBrain-Studio/nbrain-zatca-tlv](https://github.com/NBrain-Studio/nbrain-zatca-tlv) |
-| **`zatca-tlv-benchmark` (v1.0.0)** | Open CC-BY-4.0 50-case validation benchmark covering Phase 1, Phase 2 cryptographic tags & Arabic UTF-8 edge cases | [NBrain-Studio/zatca-tlv-benchmark](https://github.com/NBrain-Studio/zatca-tlv-benchmark) |
-| **`nbrain-dicom-scrub` (v1.0.0)** | Zero-dependency Python HIPAA Safe Harbor DICOM Part-10 PHI anonymizer preserving exact PixelData | [NBrain-Studio/nbrain-dicom-scrub](https://github.com/NBrain-Studio/nbrain-dicom-scrub) |
-| **`nbrain-flutter-16kb-audit` (v1.0.0)** | Zero-dependency Google Play 16KB ELF64 `PT_LOAD` binary auditor & Flutter Arabic RTL static linter | [NBrain-Studio/nbrain-flutter-16kb-audit](https://github.com/NBrain-Studio/nbrain-flutter-16kb-audit) |
-| **62-Page Engineering Handbook & Podcast** | Free Production AI, ZATCA & 16KB PDF/EPUB Handbook + 6-Episode Bilingual Podcast RSS (`nbra.in/podcast/feed.xml`) | [nbra.in/handbook](https://nbra.in/handbook) · [nbra.in/podcast](https://nbra.in/podcast) |
-
----
-
-## Verified Official Channels
-
-- **Official Website:** [https://nbra.in](https://nbra.in) · [Brand & Solutions](https://nbra.in/brand) · [Free ZATCA Tool](https://nbra.in/tools/zatca-qr-inspector) · [Live MCP Manifest](https://nbra.in/.well-known/mcp.json)
-- **Founder Entity Home:** [Eng. Nadeem Mohamed Badr El-Din (nadeembadr.com/about/)](https://nadeembadr.com/about/)
-- **Dual-Brand Press Kit:** [nadeembadr.com/brand/](https://nadeembadr.com/brand/)
-- **LinkedIn Company Page:** [linkedin.com/company/nbrain-studio](https://www.linkedin.com/company/nbrain-studio/)
-- **Dev.to Engineering Org:** [dev.to/nbrain](https://dev.to/nbrain) · Founder [dev.to/nadeembadr](https://dev.to/nadeembadr)
-- **Product Hunt Founder:** [producthunt.com/@nadeembadr00](https://www.producthunt.com/@nadeembadr00)
-- **YouTube Showcases:** [@NadeemMBadr](https://www.youtube.com/@NadeemMBadr)
-- **Direct Contact:** `support@nbra.in` · `hi@nadeembadr.com` · WhatsApp [+20 155 228 2852](https://wa.me/201552282852)
-
----
-
-### نبذة بالعربية — منظومة إن برين (NBrain)
-**منظومة إن برين (NBrain — nbra.in)** هي شركة واستوديو مصري وعربي لهندسة الذكاء الاصطناعي والرؤية الحاسوبية الطبية وأنظمة ERP السحابية والفوترة الإلكترونية السعودية **ZATCA المرحلة الثانية** وتطبيقات الموبايل المتوافقة مع **Google Play 16KB**، أسسها **[المهندس نديم محمد بدر الدين](https://nadeembadr.com/about/)** في القاهرة لخدمة الشركات في مصر والسعودية والخليج وأوروبا.
+## Verified CERN Zenodo Publications
+- **Nabd Masr (94.99% VinDr-CXR Clinical Chest X-Ray AI)**: https://doi.org/10.5281/zenodo.24861741
+- **Saudi ZATCA TLV & Agentic MCP Benchmark**: https://doi.org/10.5281/zenodo.24876434
