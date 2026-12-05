@@ -17,7 +17,7 @@
 - **Open Research Datasets & Google Dataset Search Portal**: https://nbra.in/datasets
 - **Live MCP Server (`POST /mcp`) · OpenAPI 3.1 (`/openapi.json`) · Google A2A Card (`/.well-known/agent-card.json`)**
 
-## Open-Source Engineering Ecosystem (23 Public Repositories)
+## Open-Source Engineering Ecosystem (48 Public Repositories)
 | Repository | Category | Purpose |
 | :--- | :--- | :--- |
 | [`nbrain-zatca-mcp`](https://github.com/NBrain-Studio/nbrain-zatca-mcp) | Official MCP Registry + GHCR Docker | Saudi ZATCA & UAE PINT-AE MCP Server (`v1.1.0`, Railway/Vercel/Cloudflare templates) |
@@ -47,3 +47,13 @@
 ## Verified CERN Zenodo Publications
 - **Nabd Masr (94.99% VinDr-CXR Clinical Chest X-Ray AI)**: https://doi.org/10.5281/zenodo.24861741
 - **Saudi ZATCA TLV & Agentic MCP Benchmark**: https://doi.org/10.5281/zenodo.24876434
+
+## Wave 6 Enterprise Banking, Embedded POS, PostgreSQL, Cloud PACS & Maghreb Suite
+| Repository | Category | Purpose |
+| :--- | :--- | :--- |
+| [`nbrain-zatca-phase2-crypto`](https://github.com/NBrain-Studio/nbrain-zatca-phase2-crypto) | ZATCA Phase 2 `secp256k1` CSR | Pure-Python PKCS#10 CSR generator (`OID 1.3.6.1.4.1.311.20.2`), SAN auditor & `PIH` hash-chain engine |
+| [`nbrain-gcc-wps-iso20022`](https://github.com/NBrain-Studio/nbrain-gcc-wps-iso20022) | GCC Payroll WPS & ISO 20022 | UAE MOHRE `.SIF`, Saudi HRSD Mudad, `pain.001.001.09` XML & 18-Arab-Country IBAN `MOD-97` |
+| [`nbrain-mena-postgres`](https://github.com/NBrain-Studio/nbrain-mena-postgres) | PostgreSQL `PL/pgSQL` (`PGXN`) | In-database ZATCA TLV Base64 QR, `NUMERIC` MENA/Maghreb VAT & Arab IBAN `MOD-97` (Supabase/Neon/RDS) |
+| [`nbrain-mena-pos-c99`](https://github.com/NBrain-Studio/nbrain-mena-pos-c99) | Embedded POS ANSI C99 / C++17 | Zero-allocation (`malloc`-free) single-header `nbrain_mena_pos.h` for retail POS terminals & ESP32 |
+| [`nbrain-dicomweb-orthanc-hipaa`](https://github.com/NBrain-Studio/nbrain-dicomweb-orthanc-hipaa) | Cloud PACS `DICOMweb` HIPAA | `QIDO-RS`/`WADO-RS` PS3.18 JSON sanitizer, longitudinal date-shifter & AR/EN `RadLex`/`SNOMED`/`ICD-10` |
+| [`nbrain-maghreb-einvoice`](https://github.com/NBrain-Studio/nbrain-maghreb-einvoice) | North Africa + RubyGems | Morocco DGI (`Article 145-IX` 15-digit `ICE`) & Tunisia TTN `El Fatoora` (`TEIF` Millime/FODEC/Timbre) |
