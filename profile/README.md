@@ -25,10 +25,13 @@ We build and operate **35+ live production systems** serving enterprises, hospit
 
 | Project | Description | Link |
 | :--- | :--- | :--- |
-| **Free ZATCA QR Inspector (WebMCP)** | Zero-signup 100% browser-side Saudi ZATCA Phase 1 & 2 TLV QR decoder, generator & 15% SAR VAT calculator | [nbra.in/tools/zatca-qr-inspector](https://nbra.in/tools/zatca-qr-inspector) |
+| **Free Engineering & AI Tools Hub** | Zero-signup 100% browser-side ZATCA QR Inspector (WebMCP), Saudi 15% & Egypt 14% VAT Invoice Builder, and HIPAA DICOM Anonymizer | [nbra.in/tools](https://nbra.in/tools) |
 | **`nbrain-zatca-mcp` (v1.0.0)** | Official zero-dependency Model Context Protocol (MCP) server for Claude, Cursor, VS Code & AI agents (live HTTP endpoint: `https://nbra.in/mcp`) | [NBrain-Studio/nbrain-zatca-mcp](https://github.com/NBrain-Studio/nbrain-zatca-mcp) |
 | **`nbrain-zatca-tlv` (v1.0.0)** | Zero-dependency Decimal-safe Python SDK & CLI for Saudi ZATCA Phase 1 & 2 TLV Base64 QR | [NBrain-Studio/nbrain-zatca-tlv](https://github.com/NBrain-Studio/nbrain-zatca-tlv) |
 | **`zatca-tlv-benchmark` (v1.0.0)** | Open CC-BY-4.0 50-case validation benchmark covering Phase 1, Phase 2 cryptographic tags & Arabic UTF-8 edge cases | [NBrain-Studio/zatca-tlv-benchmark](https://github.com/NBrain-Studio/zatca-tlv-benchmark) |
+| **`nbrain-dicom-scrub` (v1.0.0)** | Zero-dependency Python HIPAA Safe Harbor DICOM Part-10 PHI anonymizer preserving exact PixelData | [NBrain-Studio/nbrain-dicom-scrub](https://github.com/NBrain-Studio/nbrain-dicom-scrub) |
+| **`nbrain-flutter-16kb-audit` (v1.0.0)** | Zero-dependency Google Play 16KB ELF64 `PT_LOAD` binary auditor & Flutter Arabic RTL static linter | [NBrain-Studio/nbrain-flutter-16kb-audit](https://github.com/NBrain-Studio/nbrain-flutter-16kb-audit) |
+| **62-Page Engineering Handbook & Podcast** | Free Production AI, ZATCA & 16KB PDF/EPUB Handbook + 6-Episode Bilingual Podcast RSS (`nbra.in/podcast/feed.xml`) | [nbra.in/handbook](https://nbra.in/handbook) · [nbra.in/podcast](https://nbra.in/podcast) |
 
 ---
 
