@@ -9,9 +9,15 @@
 - **Free Browser DICOM Part-10 Header & Private-Tag Anonymizer**: https://nbra.in/tools/dicom-anonymizer
 - **Free OpenBadges 3.0 GCC E-Invoicing & AI Certification (1-Click LinkedIn)**: https://nbra.in/certifications
 - **2026–2027 State of MENA E-Invoicing & Clinical AI Benchmark Report**: https://nbra.in/reports/mena-einvoicing-ai-2026
+- **Free Egypt Tax Authority (ETA v1.0) JSON & EGS Validator**: https://nbra.in/tools/egypt-eta-validator
+- **Free Jordan JoFotara (16%), Bahrain (10%) & Oman Fawtara (5%) Validator**: https://nbra.in/tools/jordan-oman-einvoice
+- **2026–2027 Pan-MENA E-Invoicing Mandates Matrix & Shadow-DOM Embed Widget**: https://nbra.in/tools/mena-einvoicing-tracker
+- **Enterprise MENA E-Invoicing & Production AI Readiness Diagnostic**: https://nbra.in/tools/readiness-diagnostic
+- **Enterprise Security, Saudi PDPL, HIPAA & Cryptographic Trust Center**: https://nbra.in/trust
+- **Open Research Datasets & Google Dataset Search Portal**: https://nbra.in/datasets
 - **Live MCP Server (`POST /mcp`) · OpenAPI 3.1 (`/openapi.json`) · Google A2A Card (`/.well-known/agent-card.json`)**
 
-## Open-Source Engineering Ecosystem (14 Public Repositories)
+## Open-Source Engineering Ecosystem (23 Public Repositories)
 | Repository | Category | Purpose |
 | :--- | :--- | :--- |
 | [`nbrain-zatca-mcp`](https://github.com/NBrain-Studio/nbrain-zatca-mcp) | Official MCP Registry + GHCR Docker | Saudi ZATCA & UAE PINT-AE MCP Server (`v1.1.0`, Railway/Vercel/Cloudflare templates) |
@@ -28,6 +34,15 @@
 | [`nbrain-flutter-16kb-audit`](https://github.com/NBrain-Studio/nbrain-flutter-16kb-audit) | Android 15/16 & Flutter | Google Play 16KB ELF64 alignment & Arabic RTL linter |
 | [`nbrain-ollama-mena-compliance`](https://github.com/NBrain-Studio/nbrain-ollama-mena-compliance) | Local AI (Ollama) | Offline `Modelfile` for GCC e-invoicing & clinical DICOM rules |
 | [`nbrain-geo-radar`](https://github.com/NBrain-Studio/nbrain-geo-radar) | Automated Monitoring | Weekly GitHub Actions GEO & Knowledge Graph telemetry radar v3.0 |
+| [`nbrain-agent-skills`](https://github.com/NBrain-Studio/nbrain-agent-skills) | `skills.sh` + Claude Marketplace | AI coding agent skills, Claude Code plugin marketplace & Cursor `.mdc` rules |
+| [`nbrain-mena-einvoice-rs`](https://github.com/NBrain-Studio/nbrain-mena-einvoice-rs) | Rust SDK (`crates.io` ready) | Zero-dependency safe Rust SDK for ZATCA TLV, Egypt ETA, UAE Peppol & `i128` VAT |
+| [`nbrain-mena-einvoice-php`](https://github.com/NBrain-Studio/nbrain-mena-einvoice-php) | PHP 8 & Laravel (`Packagist`) | Zero-dependency Composer package (`nbrain/mena-einvoice`) for MENA e-invoicing |
+| [`nbrain-mena-einvoice-dotnet`](https://github.com/NBrain-Studio/nbrain-mena-einvoice-dotnet) | .NET 8 C# SDK (`NuGet`) | Enterprise `decimal` C# SDK (`NBrain.MenaEInvoice`) with XML IntelliSense docs |
+| [`nbrain-zatca-flutter`](https://github.com/NBrain-Studio/nbrain-zatca-flutter) | Dart & Flutter (`pub.dev`) | Cross-platform `BigInt` VAT, ZATCA TLV & Arabic RTL BiDi LTR-isolate SDK |
+| [`homebrew-tap`](https://github.com/NBrain-Studio/homebrew-tap) | Homebrew · Winget · Postman | Official Homebrew Formula, Winget manifest, Postman v2.1 Collection & OpenAPI 3.1 |
+| [`nabd-masr-grand-challenge`](https://github.com/NBrain-Studio/nabd-masr-grand-challenge) | Biomedical Imaging Docker | Grand-Challenge.org blinded thoracic radiograph container (`94.99%` AUROC + Platt) |
+| [`nbrain-egypt-eta`](https://github.com/NBrain-Studio/nbrain-egypt-eta) | Egypt ETA MCP & Rust CLI | Egyptian Tax Authority canonicalization, SHA-256 UUID & VAT/WHT validator |
+| [`nbrain-saudi-nphies-fhir`](https://github.com/NBrain-Studio/nbrain-saudi-nphies-fhir) | Saudi CHI NPHIES HL7 FHIR | HL7 FHIR R4 claim, ICD-10-AM, dental FDI & Saudi ID Luhn validator |
 
 ## Verified CERN Zenodo Publications
 - **Nabd Masr (94.99% VinDr-CXR Clinical Chest X-Ray AI)**: https://doi.org/10.5281/zenodo.24861741
