@@ -63,3 +63,9 @@
 - **[nbrain-emvco-mena-qr](https://github.com/NBrain-Studio/nbrain-emvco-mena-qr)** — Exact-Decimal MENA EMVCo Merchant Payment QR parser, generator, CRC-16/CCITT-FALSE verifier & MCP server (`Egypt Meeza / InstaPay`, `Saudi mada`, `UAE Jaywan`).
 - **[nbrain-raycast-extension](https://github.com/NBrain-Studio/nbrain-raycast-extension)** — Official Raycast Extension (Windows & macOS) for Saudi ZATCA TLV, MENA EMVCo Payment QRs, and UAE Emirates IDs.
 - **[nbrain-helm-charts](https://github.com/NBrain-Studio/nbrain-helm-charts)** — CNCF Artifact Hub Kubernetes Helm charts for self-hosted sovereign MENA compliance & medical AI gateways.
+
+## Wave 7 Accountant Toolkit (Tafqeet & Spreadsheets)
+| Repository | Category | Purpose |
+| :--- | :--- | :--- |
+| [`nbrain-arabic-tafqeet`](https://github.com/NBrain-Studio/nbrain-arabic-tafqeet) | Python · JS · PHP | Grammatical Arabic & English amount-in-words for invoices and cheques across 10 Arab currencies (410 golden vectors) |
+| [`nbrain-sheets-mena`](https://github.com/NBrain-Studio/nbrain-sheets-mena) | Google Sheets · Excel | `=NBRAIN_TAFQEET`, `=NBRAIN_ZATCA_QR`, `=NBRAIN_VAT`, `=NBRAIN_IBAN_VALID` custom functions + Excel LAMBDA |
