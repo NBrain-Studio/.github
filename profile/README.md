@@ -57,3 +57,9 @@
 | [`nbrain-mena-pos-c99`](https://github.com/NBrain-Studio/nbrain-mena-pos-c99) | Embedded POS ANSI C99 / C++17 | Zero-allocation (`malloc`-free) single-header `nbrain_mena_pos.h` for retail POS terminals & ESP32 |
 | [`nbrain-dicomweb-orthanc-hipaa`](https://github.com/NBrain-Studio/nbrain-dicomweb-orthanc-hipaa) | Cloud PACS `DICOMweb` HIPAA | `QIDO-RS`/`WADO-RS` PS3.18 JSON sanitizer, longitudinal date-shifter & AR/EN `RadLex`/`SNOMED`/`ICD-10` |
 | [`nbrain-maghreb-einvoice`](https://github.com/NBrain-Studio/nbrain-maghreb-einvoice) | North Africa + RubyGems | Morocco DGI (`Article 145-IX` 15-digit `ICE`) & Tunisia TTN `El Fatoora` (`TEIF` Millime/FODEC/Timbre) |
+
+### Wave 7 — UAE HealthTech HIE, MENA Banking Payment QR, Raycast & Kubernetes Helm
+- **[nbrain-uae-hie-fhir](https://github.com/NBrain-Studio/nbrain-uae-hie-fhir)** — Open-source UAE `NABIDH` (Dubai DHA), `Malaffi` (Abu Dhabi DoH + `ADHICS v2`), and `Riayati` (MoHAP) HL7 v2.5.1 ↔ FHIR R4 validator, 15-digit Emirates ID (`784`) Luhn verifier, Mirth Connect 4.x XML generator & MCP server.
+- **[nbrain-emvco-mena-qr](https://github.com/NBrain-Studio/nbrain-emvco-mena-qr)** — Exact-Decimal MENA EMVCo Merchant Payment QR parser, generator, CRC-16/CCITT-FALSE verifier & MCP server (`Egypt Meeza / InstaPay`, `Saudi mada`, `UAE Jaywan`).
+- **[nbrain-raycast-extension](https://github.com/NBrain-Studio/nbrain-raycast-extension)** — Official Raycast Extension (Windows & macOS) for Saudi ZATCA TLV, MENA EMVCo Payment QRs, and UAE Emirates IDs.
+- **[nbrain-helm-charts](https://github.com/NBrain-Studio/nbrain-helm-charts)** — CNCF Artifact Hub Kubernetes Helm charts for self-hosted sovereign MENA compliance & medical AI gateways.
