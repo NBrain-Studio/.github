@@ -1,6 +1,18 @@
 # NBrain (منظومة إن برين — nbra.in)
 
-**Independent Egyptian & MENA AI Engineering, GCC E-Invoicing ERP, Clinical Medical Imaging & 16KB Mobile Studio** — founded in Cairo, Egypt by **[Eng. Nadeem Mohamed Badr El-Din (م. نديم محمد بدر الدين)](https://nadeembadr.com/about/)** (`ORCID: 0009-0005-5836-2631`).
+**Independent Egyptian & MENA AI Engineering, GCC E-Invoicing ERP, Clinical Medical Imaging, Rust/WebAssembly Creative Engines & 16KB Mobile Studio** — founded in Cairo, Egypt by **[Eng. Nadeem Mohamed Badr El-Din (م. نديم محمد بدر الدين)](https://nadeembadr.com/about/)** (`ORCID: 0009-0005-5836-2631`).
+
+## Featured Production Flagships (Start Here — For CTOs, Hospitals & Enterprise Teams)
+| Flagship System | Production Proof & Live Demo | Canonical Source & Registry |
+| :--- | :--- | :--- |
+| **1. Nabd Masr — Clinical Chest X-Ray AI** | **94.99% Mean AUROC** (`VinDr-CXR`), **50,525 held-out scans**, Egyptian Cabinet Spotlight · [`nabdmasr.nbra.in`](https://nabdmasr.nbra.in) | [`nabd-masr-grand-challenge`](https://github.com/NBrain-Studio/nabd-masr-grand-challenge) · [CERN DOI `10.5281/zenodo.24861741`](https://doi.org/10.5281/zenodo.24861741) |
+| **2. ArtCraft — 17-App Rust & WebAssembly Suite** | **16 Live In-Browser WASM Studios** (PSD, NLE, Vector, CAD, PDF/OCR, UI, Excel, DAW), **8,394 commands**, **905 MCP tools** · [`nbra.in/craft`](https://nbra.in/craft) | [`nbrain-artcraft-mcp-spec`](https://github.com/NBrain-Studio/nbrain-artcraft-mcp-spec) · Official MCP Registry |
+| **3. Saudi ZATCA Phase 1/2 & Pan-MENA E-Invoicing** | Pure-Python `secp256k1` CSR, TLV Tags 1–9, UBL 2.1 XML & 12-Tool Live HTTP MCP · [`nbra.in/tools`](https://nbra.in/tools) | [`nbrain-zatca-mcp`](https://github.com/NBrain-Studio/nbrain-zatca-mcp) · [`nbrain-zatca-phase2-crypto`](https://github.com/NBrain-Studio/nbrain-zatca-phase2-crypto) |
+| **4. Egypt Tax Authority (ETA) & UHIS/GAHAR FHIR** | Official `sdk.invoicing.eta.gov.eg` SHA-256 UUID + Egypt UHIA HL7 FHIR R4 & 14-Digit National ID · [`nbra.in/tools/egypt-uhis-fhir`](https://nbra.in/tools/egypt-uhis-fhir) | [`nbrain-egypt-eta`](https://github.com/NBrain-Studio/nbrain-egypt-eta) · [`nbrain-egypt-uhis-fhir`](https://github.com/NBrain-Studio/nbrain-egypt-uhis-fhir) |
+| **5. Saudi CHI NPHIES FHIR & SDAIA PDPL Privacy** | HL7 FHIR R4 Claims, Saudi Luhn ID, Cross-Border Residency Gate & Arabic-Indic PII Tokenizer · [`nbra.in/tools/sdaia-pdpl-auditor`](https://nbra.in/tools/sdaia-pdpl-auditor) | [`nbrain-saudi-nphies-fhir`](https://github.com/NBrain-Studio/nbrain-saudi-nphies-fhir) · [`nbrain-sdaia-pdpl-privacy`](https://github.com/NBrain-Studio/nbrain-sdaia-pdpl-privacy) |
+| **6. MedCore CephTrace & HIPAA DICOM Scrubbing** | IEEE-754 `float64` 29-landmark orthodontic geometry & zero-upload DICOM Part-10/DICOMweb PHI anonymizer · [`cephtrace.nbra.in`](https://cephtrace.nbra.in) | [`nbrain-cephtrace-geo`](https://github.com/NBrain-Studio/nbrain-cephtrace-geo) · [CERN DOI `10.5281/zenodo.24878315`](https://doi.org/10.5281/zenodo.24878315) |
+
+> **Supply-Chain Anti-Squatting Policy:** Install NBrain packages directly from verified `github.com/NBrain-Studio` tags (`pip install "git+https://github.com/NBrain-Studio/<repo>.git@v1.0.0"`), Go Proxy, JitPack, or signed `ghcr.io/nbrain-studio/*` containers. Full provenance manifest: [`nbra.in/.well-known/nbrain-supply-chain.json`](https://nbra.in/.well-known/nbrain-supply-chain.json).
 
 ## Live Flagship Web Tools, APIs & Certification (`https://nbra.in`)
 - **Free Saudi ZATCA Phase 1 & 2 QR Inspector (WebMCP)**: https://nbra.in/tools/zatca-qr-inspector
@@ -47,6 +59,8 @@
 ## Verified CERN Zenodo Publications
 - **Nabd Masr (94.99% VinDr-CXR Clinical Chest X-Ray AI)**: https://doi.org/10.5281/zenodo.24861741
 - **Saudi ZATCA TLV & Agentic MCP Benchmark**: https://doi.org/10.5281/zenodo.24876434
+- **Clinical DICOM Privacy & Float64 Cephalometric Geometry**: https://doi.org/10.5281/zenodo.24878315
+- **NBrain Sovereign MENA Fiscal, Healthcare FHIR & MCP Suite**: https://doi.org/10.5281/zenodo.24880630
 
 ## Wave 6 Enterprise Banking, Embedded POS, PostgreSQL, Cloud PACS & Maghreb Suite
 | Repository | Category | Purpose |
