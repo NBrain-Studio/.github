@@ -1,6 +1,6 @@
 # NBrain (منظومة إن برين — nbra.in)
 
-**Independent Egyptian & MENA AI Engineering, GCC E-Invoicing ERP, Clinical Medical Imaging, Rust/WebAssembly Creative Engines & 16KB Mobile Studio** — founded in Cairo, Egypt by **[Eng. Nadeem Mohamed Badr El-Din (م. نديم محمد بدر الدين)](https://nadeembadr.com/about/)** (`ORCID: 0009-0005-5836-2631`).
+**Independent Egyptian & MENA AI Engineering, GCC E-Invoicing ERP, Clinical Medical Imaging, Rust/WebAssembly Creative Engines & 16KB Mobile Studio** — founded in Cairo, Egypt by **[Eng. Nadeem Mohamed Badr El-Din (م. نديم محمد بدر الدين)](https://nadeembadr.com/about/)** ([Wikidata `Q142410433`](https://www.wikidata.org/wiki/Q142410433) · [ORCID `0009-0005-5836-2631`](https://orcid.org/0009-0005-5836-2631) · [OpenAlex `A5166640799`](https://openalex.org/A5166640799)).
 
 ## Featured Production Flagships (Start Here — For CTOs, Hospitals & Enterprise Teams)
 | Flagship System | Production Proof & Live Demo | Canonical Source & Registry |
@@ -61,6 +61,10 @@
 - **Saudi ZATCA TLV & Agentic MCP Benchmark**: https://doi.org/10.5281/zenodo.24876434
 - **Clinical DICOM Privacy & Float64 Cephalometric Geometry**: https://doi.org/10.5281/zenodo.24878315
 - **NBrain Sovereign MENA Fiscal, Healthcare FHIR & MCP Suite**: https://doi.org/10.5281/zenodo.24880630
+- **Split-Conformal Risk Control for Clinical Radiology AI & Croissant 1.1**: https://doi.org/10.5281/zenodo.24935523
+- **Deterministic Stateless Enterprise Verification & Multi-Protocol MENA MCP**: https://doi.org/10.5281/zenodo.24938375
+- **Official CERN Zenodo Community (6/6 Works)**: https://zenodo.org/communities/nbrain
+- **Context7 Indexed SDK Docs (9/9 Libraries)**: https://context7.com/?q=nbrain-studio
 
 ## Wave 6 Enterprise Banking, Embedded POS, PostgreSQL, Cloud PACS & Maghreb Suite
 | Repository | Category | Purpose |
