@@ -2,6 +2,19 @@
 
 **Independent Egyptian & MENA AI Engineering, GCC E-Invoicing ERP, Clinical Medical Imaging, Rust/WebAssembly Creative Engines & 16KB Mobile Studio** — founded in Cairo, Egypt by **[Eng. Nadeem Mohamed Badr El-Din (م. نديم محمد بدر الدين)](https://nadeembadr.com/about/)** ([Wikidata `Q142410433`](https://www.wikidata.org/wiki/Q142410433) · [ORCID `0009-0005-5836-2631`](https://orcid.org/0009-0005-5836-2631) · [OpenAlex `A5166640799`](https://openalex.org/A5166640799)).
 
+<!-- TOP6-FLAGSHIP-PINS -->
+## Pinned Flagship Packages (Top 6 Core Repositories — Start Here)
+
+| Flagship Repository | Core Engineering Scope | Verification & DOI |
+| :--- | :--- | :--- |
+| [**`nbrain-zatca-mcp`**](https://github.com/NBrain-Studio/nbrain-zatca-mcp) | Official MCP Registry Server (`v1.1.0`) for Saudi ZATCA Phase 1/2 & UAE PINT-AE | [CERN DOI `10.5281/zenodo.24876434`](https://doi.org/10.5281/zenodo.24876434) · `POST https://nbra.in/mcp` |
+| [**`nbrain-zatca-tlv`**](https://github.com/NBrain-Studio/nbrain-zatca-tlv) | Zero-Dependency Python ZATCA Fatoora TLV QR Encoder/Decoder & Decimal 15% VAT SDK | [Context7 Indexed](https://context7.com/nbrain-studio/nbrain-zatca-tlv) · [`zatca.nbra.in`](https://zatca.nbra.in) |
+| [**`nbrain-dicom-scrub`**](https://github.com/NBrain-Studio/nbrain-dicom-scrub) | Zero-Dependency Clinical DICOM Part-10 Header & Odd-Group PHI Auditing Toolkit | [CERN DOI `10.5281/zenodo.24878315`](https://doi.org/10.5281/zenodo.24878315) · [`nbra.in/tools/dicom-anonymizer`](https://nbra.in/tools/dicom-anonymizer) |
+| [**`nbrain-arabic-deterministic-rag`**](https://github.com/NBrain-Studio/nbrain-arabic-deterministic-rag) | Zero-Dependency Arabic Normalizer, GEO-SFE Chunker, BM25/RRF & SHA-256 Citation Lock | [CERN DOI `10.5281/zenodo.24880630`](https://doi.org/10.5281/zenodo.24880630) |
+| [**`nbrain-clinical-conformal-calibration`**](https://github.com/NBrain-Studio/nbrain-clinical-conformal-calibration) | Split Conformal Risk Control, Temperature Scaling & Croissant 1.1 Thoracic Radiology AI | [CERN DOI `10.5281/zenodo.24935523`](https://doi.org/10.5281/zenodo.24935523) |
+| [**`nbrain-cephtrace-geo`**](https://github.com/NBrain-Studio/nbrain-cephtrace-geo) | IEEE-754 `float64` 29-Landmark Orthodontic Cephalometric Geometry Solver (`MedCore CephTrace`) | [`nadeembadr.com/case-studies/medcore-cephtrace/`](https://nadeembadr.com/case-studies/medcore-cephtrace/) |
+<!-- /TOP6-FLAGSHIP-PINS -->
+
 ## Featured Production Flagships (Start Here — For CTOs, Hospitals & Enterprise Teams)
 | Flagship System | Production Proof & Live Demo | Canonical Source & Registry |
 | :--- | :--- | :--- |
